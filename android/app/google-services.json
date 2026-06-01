@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "633079496812",
+    "firebase_url": "https://http-client-ed5a8-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "http-client-ed5a8",
+    "storage_bucket": "http-client-ed5a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:633079496812:android:ab15f6640ccf7e7d255849",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgm26YyN8FsH2hOu2bMgjZCR8A3O3totg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
